@@ -137,8 +137,8 @@ If you use this code, please cite it. A citation file (`CITATION.cff`) will be
 added; in the meantime:
 
 ```
-Mollica, B. K. (2026). Multimodal Neurovisceral Integration under HRV
-Biofeedback [Computer software]. https://github.com/<org-or-user>/<repo-name>
+Mollica B. K. , Fujita A., Nagsaki M.(2026). Multimodal Neurovisceral Integration under HRV
+Biofeedback. https://github.com/mollicabk/bepe_project.git
 ```
 
 ## Funding
@@ -161,4 +161,4 @@ Distributed under the MIT License. See [`LICENSE`](./LICENSE) for details.
 
 ## Contact
 
-Bruno Kleine Mollica — <your-email@usp.br>
+Bruno Kleine Mollica — <bkmollica@usp.br>
