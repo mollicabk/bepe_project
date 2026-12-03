@@ -143,9 +143,7 @@ Biofeedback. https://github.com/mollicabk/bepe_project.git
 
 ## Funding
 
-This work was supported by the São Paulo Research Foundation (FAPESP): BEPE
-grant #2026/xxxxx-x and thematic grant #2023/18337-3; and by CNPq grants
-#443972/2024-9 and #446168/2024-6. The opinions, hypotheses, and conclusions or
+This work was supported by the São Paulo Research Foundation (FAPESP). The opinions, hypotheses, and conclusions or
 recommendations expressed in this material are those of the author and do not
 necessarily reflect the views of FAPESP.
 
